@@ -1,0 +1,112 @@
+.App {
+  text-align: center;
+}
+
+.Cashier-Header {
+  text-align: center;
+  margin-bottom: 30px;
+  border-bottom: 1px solid;
+}
+
+.workspace {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  border-top: 1px solid;
+  padding-top: 30px;
+}
+
+.form-panel {
+  flex: 1 1 50%;
+  display: flex;
+  flex-direction: column; 
+  gap: 20px;
+}
+
+.cashiers-panel {
+  border-top: 1px solid #ccc;
+  padding-top: 15px;
+}
+
+.waiting-panel {
+  flex: 1 1 50%;
+  border-left: 1px solid #ccc;
+  padding-left: 20px;
+}
+
+
+
+
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+
+
+/*.Cashier-Header {
+  text-align: center;
+  margin-bottom: 30px;
+  border-bottom: 1px solid;
+}
+
+.workspace {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  border-top: 1px solid;
+  padding-top: 30px;
+}
+
+.form-panel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.cashiers-panel {
+  border-top: 1px solid #ccc;
+  padding-top: 15px;
+}
+
+.waiting-panel {
+  flex: 1;
+  border-left: 1px solid #ccc;
+  padding-left: 20px;
+}
+*/
